@@ -1,6 +1,9 @@
 # Plano de Projeto (Plan.md)
 ## Zwei PixelCompact | Conversor de Imagens para JPG Compacto Web
 
+> **Repositório Oficial:** `https://github.com/ZweiSpy/Projeto_conversorIMG-JPG`  
+> **Linha de Produto:** Zwei Desktop Studio (Web + Executável Nativo `PyWebView` 100% Local) — **Zwei Coorporações LTDA**
+
 ---
 
 ## 1. Visão Geral e Contexto
